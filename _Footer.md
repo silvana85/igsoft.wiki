@@ -1,4 +1,4 @@
-[Requerimientos - TP FINAL - IS - UCEL 2019](https://drive.google.com/drive/u/1/folders/1lb4c21OcRWnlwuAmEEzcFfafCb4AkDdR)
+[Requerimientos - TP FINAL - IS - UCEL 2019](https://docs.google.com/document/d/18GzoswwX8aKW9jb-RWUHf_pR_2Kd6-qLe_5B5bnQ62A/edit)
 
 [Plan de Administración de la Configuración - TP FINAL - IS - UCEL 2019](https://docs.google.com/document/d/1t2j00XrYJDbvsNdsGDIJs-g-G8DTSXaBPI8kB087mTY/edit)
 
